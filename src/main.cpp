@@ -9,5 +9,6 @@ void setup() {
 
 void loop() {
   delay(1000);
-  
+  delay(1000);
+  Serial.println("Hello from ESP32-S3");
 }
